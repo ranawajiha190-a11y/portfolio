@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wajeeha Rajput | Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: #fff;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .navbar {
+            background: #111;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(to right, #0d0d0d, #1a1a1a);
+            padding-top: 80px;
+        }
+
+        .hero img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #00ffcc;
+            margin-top: 20px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 40px;
+            text-align: center;
+            color: #00ffcc;
+        }
+
+        .card-custom {
+            background: #1e1e1e;
+            border: none;
+            border-radius: 15px;
+            padding: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+
+
+
+
+        }
+
+        .card-custom:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 20px rgba(0, 255, 204, 0.5);
+        }
+
+        .form-custom {
+            background: #1e1e1e;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 0 15px rgba(0, 255, 204, 0.2);
+        }
+
+        footer {
+            background: #111;
+            padding: 20px 0;
+            text-align: center;
+            color: #aaa;
+            margin-top: 50px;
+        }
+
+        .social-icons a {
+            color: #00ffcc;
+            font-size: 1.5rem;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="/wajeeha_rajput-removebg-preview.png" alt="Logo" width="90" height="90"
+                    class="d-inline-block align-text-top">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="hero mt-5" id="home">
+        <div class="container" data-aos="zoom-in">
+            <h1 class="display-4 fw-bold">Hi, I'm <span style="color:#00ffcc;">Wajeeha Rajput</span></h1>
+            <h3 class="mt-3">Software Engineering Student | Frontend Developer | Content Writer</h3>
+            <p class="mt-3">6+ Months Project Experience</p>
+            <div class="social-icons mt-4">
+                <a href="#"><i class="bi bi-github"></i></a>
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+            </div>
+            <img src="./pg.jpeg" alt="Profile Picture">
+        </div>
+    </section>
+
+
+    <section id="about" class="py-5">
+        <div class="container" data-aos="fade-up">
+            <h2 class="section-title">About Me</h2>
+            <p class="text-center">I am Wajeeha Rajput, a passionate Software Engineering student with a deep interest
+                in technology and creativity. Over the past few months, I have gained valuable hands-on experience
+                through multiple projects, which has helped me understand how to build responsive, functional, and
+                visually appealing websites. My expertise lies in front-end development using HTML, CSS, and Bootstrap,
+                and I constantly challenge myself to explore modern tools and frameworks that make web experiences
+                smoother and more engaging.
+
+                In addition to coding, I also enjoy content writing, which allows me to combine creativity with
+                technical skills. Whether it is developing a user-friendly website or writing impactful content, my
+                focus is always on delivering quality work that leaves a lasting impression.
+
+                I believe in continuous learning, dedication, and smart work. My long-term goal is to become a skilled
+                developer who can design and build professional digital solutions that not only meet client requirements
+                but also provide users with great experiences. With strong determination and a creative mindset, I am
+                always ready to take on new challenges and grow as a professional in the tech world.</p>
+        </div>
+    </section>
+
+
+    <section id="services" class="py-5">
+        <div class="container" data-aos="fade-up">
+            <h2 class="section-title">My Services</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card-custom h-100" data-aos="zoom-in">
+                        <i class="bi bi-code-slash fs-1 text-center d-block mb-3" style="color:#00ffcc;"></i>
+                        <h5 class="text-center">Web Development</h5>
+                        <p class="text-center">Responsive and modern websites using HTML, CSS, Bootstrap, and
+                            JavaScript.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-custom h-100" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="bi bi-pencil-square fs-1 text-center d-block mb-3" style="color:#00ffcc;"></i>
+                        <h5 class="text-center">Content Writing</h5>
+                        <p class="text-center">Engaging and professional content for blogs, websites, and social media
+                            platforms.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-custom h-100" data-aos="zoom-in" data-aos-delay="400">
+                        <i class="bi bi-brush fs-1 text-center d-block mb-3" style="color:#00ffcc;"></i>
+                        <h5 class="text-center">UI/UX Design</h5>
+                        <p class="text-center">Clean and user-friendly designs with a focus on great user experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="portfolio" class="py-5">
+        <div class="container" data-aos="fade-up">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card-custom" data-aos="flip-left">
+                        <h5>Microsoft Office Project</h5>
+                        <p>
+                            My first project was created in Microsoft Office (Excel & Word), where I designed a student
+                            marksheet with proper formatting, formulas, and result calculations. This project helped me
+                            strengthen my skills in MS Office tools, especially Excel functions and document
+                            presentation.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-custom" data-aos="flip-left" data-aos-delay="200">
+                        <h5>Burhan Bakers Website</h5>
+                        <p>
+                            My second project was a professional website for Burhan Bakers, developed using HTML and
+                            CSS. The website included a beautiful menu section with cakes and cookies, an attractive
+                            layout, and a user-friendly design. This project improved my web designing skills and gave
+                            me confidence in building small business websites.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-custom" data-aos="flip-left" data-aos-delay="400">
+                        <h5>Kids Zone – Official Website (eProject)</h5>
+                        <p>
+                            My third project was my eProject, where I created the Kids Zone Official Website. This
+                            website included interactive and creative sections for children such as Alphabet learning,
+                            Animal sounds, and Kids-friendly design. The project was built with HTML, CSS, and
+                            JavaScript, making it both fun and educational. This project gave me real experience in
+                            handling front-end development with creativity and responsiveness.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container" data-aos="fade-up">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form class="form-custom">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" class="form-control bg-dark text-light" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Your Email</label>
+                            <input type="email" class="form-control bg-dark text-light" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control bg-dark text-light" id="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-outline-info w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Wajeeha Rajput. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+
+</html>
